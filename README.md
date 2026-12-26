@@ -1,6 +1,6 @@
 # Undangan Digital — Arka & Laras (placeholder)
 
-Undangan pernikahan satu halaman menyerupai https://hi.cintakami.com/alif-nia/ :
+Undangan pernikahan satu halaman:
 cover pembuka dengan nama tamu, hero, kutipan, profil mempelai, countdown,
 jadwal akad/resepsi + Google Maps, **amplop digital (QRIS + rekening)**,
 galeri lightbox, buku ucapan/RSVP, penutup, dan **musik latar**.
